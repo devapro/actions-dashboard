@@ -1,0 +1,5 @@
+{
+  "name": "GitHub Actions Dashboard",
+  "description": "A user interface to view, filter, and run GitHub Actions for a specific repository. It shows the history of actions, lists active and pending runs, and allows triggering new workflows.",
+  "requestFramePermissions": []
+}
